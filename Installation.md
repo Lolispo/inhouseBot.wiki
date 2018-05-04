@@ -6,6 +6,10 @@ Install npm if not already installed
 
 Should install everything necessary from package.json
 
+3. Configurate __conf.json__ to have wanted prefix and bot token set up. 
+
+Rename the file __conf.json.EXAMPLE__ into __conf.json__ and add this information. 
+
 To run:
 
 Run the following command: 
