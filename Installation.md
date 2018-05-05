@@ -15,3 +15,6 @@ To run:
 Run the following command: 
 
 ``node bot.js``
+
+
+**Important** Bot needs to get access to edit messages, to remove spam, or will cause errors
