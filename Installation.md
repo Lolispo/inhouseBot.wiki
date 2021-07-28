@@ -16,15 +16,16 @@ Install npm if not already installed
 
 Should install everything necessary from package.json
 
-3. Configurate __conf.json__ to have wanted prefix, bot token and database password set up. 
+3. Configurate __.env__ by copying __.env.EXAMPLE__ and add all information necessary
 
-Rename the file __conf.json.EXAMPLE__ into __conf.json__ and add this information. 
+To run tests:
+`npm run test`
 
-To run:
+To start the bot:
 
-Run the following command: 
+`npm run start`
 
-`node bot.js`
+If it works successfully, you should get no error messages and it should say "ready to rumble" in your terminal
 
 
 **Important** Bot needs to get access to edit messages, to remove spam, or will cause errors
