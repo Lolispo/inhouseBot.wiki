@@ -16,7 +16,7 @@ Install npm if not already installed
 
 Should install everything necessary from package.json
 
-3. Configurate __.env__ by copying __.env.EXAMPLE__ and add all information necessary
+3. Configurate __.env__ by copying __.env.SAMPLE__ and add all information necessary
 
 To run tests:
 `npm run test`
