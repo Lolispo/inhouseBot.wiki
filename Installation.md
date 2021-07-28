@@ -1,3 +1,13 @@
+## Requirements for all functionalities
+1. A discord bot (Register a discord bot)
+- Add the discord bot token after generation to your .env file in your code
+- Add the discord bot to the server
+2. A MySQL database
+- Configure connection information in your .env file
+
+
+## Configure code
+
 1. Clone / Download repository
 
 Install npm if not already installed
